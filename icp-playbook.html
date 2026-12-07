@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICP Playbook — Upper Market LinkedIn Outbound</title>
+<meta name="claude:search" content="ICP playbook for LinkedIn outbound targeting upper-market agencies and lead gen firms. Covers qualification criteria, prospect mining methods, DM sequences, and expected conversion numbers for $10K–$20K deal sizes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&display=swap" rel="stylesheet">
+<style>
+/* Tokens: dark ink + warm stone palette, Fraunces display / Inter body, single-column document */
+:root {
+  --bg: #FAFAF8;
+  --bg-card: #FFFFFF;
+  --bg-highlight: #FFF8ED;
+  --bg-accent: #1A1A1A;
+  --text: #1A1A1A;
+  --text-muted: #6B6B6B;
+  --text-on-accent: #FFFFFF;
+  --accent: #C4501A;
+  --accent-light: #F4E8DF;
+  --border: #E5E5E0;
+  --success: #2D7A3A;
+  --danger: #C4301A;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161614;
+    --bg-card: #1E1E1C;
+    --bg-highlight: #2A2520;
+    --bg-accent: #F0F0EC;
+    --text: #EDEDEB;
+    --text-muted: #9A9A96;
+    --text-on-accent: #1A1A1A;
+    --accent: #E8723A;
+    --accent-light: #2E2218;
+    --border: #333330;
+    --success: #4CAF5C;
+    --danger: #E84C3A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161614;
+  --bg-card: #1E1E1C;
+  --bg-highlight: #2A2520;
+  --bg-accent: #F0F0EC;
+  --text: #EDEDEB;
+  --text-muted: #9A9A96;
+  --text-on-accent: #1A1A1A;
+  --accent: #E8723A;
+  --accent-light: #2E2218;
+  --border: #333330;
+  --success: #4CAF5C;
+  --danger: #E84C3A;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { font-size: 16px; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+/* Cover */
+.cover {
+  text-align: center;
+  padding: 64px 0 48px;
+  border-bottom: 3px solid var(--text);
+  margin-bottom: 48px;
+}
+.cover h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 900;
+  font-size: 2.75rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+.cover .subtitle {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+.cover .meta {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cover .meta span { margin: 0 6px; }
+
+/* Section headers */
+.section-label {
+  display: inline-block;
+  background: var(--bg-accent);
+  color: var(--text-on-accent);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 3px;
+  margin-bottom: 8px;
+}
+h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 800;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  margin-bottom: 6px;
+}
+h2 + .section-desc {
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  margin-bottom: 24px;
+}
+h3 {
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+
+/* Divider */
+.divider {
+  height: 3px;
+  background: var(--accent);
+  border: none;
+  margin: 8px 0 24px;
+}
+
+/* Info grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+.info-grid .cell {
+  background: var(--bg-card);
+  padding: 16px 20px;
+}
+.info-grid .cell-label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.info-grid .cell-value {
+  font-weight: 700;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+@media (max-width: 500px) {
+  .info-grid { grid-template-columns: 1fr; }
+}
+
+/* Callout */
+.callout {
+  background: var(--bg-highlight);
+  border-left: 3px solid var(--accent);
+  padding: 16px 20px;
+  margin: 24px 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+.callout strong { font-weight: 700; }
+
+/* Checklist */
+.check-list { list-style: none; padding: 0; }
+.check-list li {
+  padding: 8px 0;
+  padding-left: 28px;
+  position: relative;
+  font-size: 0.9375rem;
+  border-bottom: 1px solid var(--border);
+}
+.check-list li:last-child { border-bottom: none; }
+.check-list li::before {
+  position: absolute;
+  left: 0;
+  top: 8px;
+  font-size: 0.875rem;
+}
+.check-list.qualify li::before { content: "\2714"; color: var(--success); }
+.check-list.disqualify li::before { content: "\2718"; color: var(--danger); }
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  margin: 16px 0 24px;
+}
+thead {
+  background: var(--bg-accent);
+  color: var(--text-on-accent);
+}
+th {
+  text-align: left;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+tr:last-child td { border-bottom: none; }
+
+/* Stats row */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+.stat-box {
+  background: var(--bg-accent);
+  color: var(--text-on-accent);
+  text-align: center;
+  padding: 20px 12px;
+  border-radius: 6px;
+}
+.stat-box .num {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 800;
+  font-size: 1.75rem;
+  line-height: 1;
+}
+.stat-box .label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+@media (max-width: 500px) {
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* DM script box */
+.dm-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 20px;
+  margin: 16px 0;
+}
+.dm-box .step-label {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+.dm-box .step-timing {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+.dm-box .script {
+  font-style: italic;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+/* Search box */
+.search-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 20px;
+  margin: 16px 0;
+}
+.search-box h4 {
+  font-weight: 700;
+  font-size: 0.9375rem;
+  margin-bottom: 10px;
+}
+.search-box ul {
+  padding-left: 20px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+/* Profile split */
+.profile-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 16px 0;
+}
+.profile-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 20px;
+}
+.profile-card h4 {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.profile-card p {
+  font-size: 0.875rem;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+@media (max-width: 500px) {
+  .profile-split { grid-template-columns: 1fr; }
+}
+
+/* Revenue callout */
+.revenue-callout {
+  background: var(--bg-highlight);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 16px 20px;
+  text-align: center;
+  margin: 24px 0;
+  font-size: 0.9375rem;
+}
+
+/* Section spacing */
+.section { margin-bottom: 56px; }
+.page-break { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--border); }
+
+/* Pain grid */
+.pain-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 16px 0;
+}
+.pain-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 16px;
+}
+.pain-card .pain-label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.pain-card .pain-text {
+  font-weight: 700;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+@media (max-width: 500px) {
+  .pain-grid { grid-template-columns: 1fr; }
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- COVER -->
+  <div class="cover">
+    <h1>ICP Playbook</h1>
+    <p class="subtitle">LinkedIn Outbound — Qualification, Prospecting &amp; Scripts</p>
+    <p class="meta">
+      ICP #1: Growth-Stage Agencies Scaling Past $50K/mo<br>
+      ICP #2: Established Lead Gen Firms Going Enterprise
+    </p>
+    <p class="meta" style="margin-top:12px">
+      Volume: 20–25 Connections/Day <span>|</span> 1–2 Profiles
+    </p>
+    <p class="meta" style="margin-top:8px">December 2026 <span>|</span> Confidential</p>
+  </div>
+
+  <!-- SETUP -->
+  <div class="section">
+    <div class="section-label">Setup</div>
+    <h2>Your Outbound Setup</h2>
+    <p class="section-desc">Volume, profiles, and daily capacity</p>
+    <hr class="divider">
+
+    <div class="info-grid">
+      <div class="cell">
+        <div class="cell-label">Profiles</div>
+        <div class="cell-value">1–2 LinkedIn profiles (Premium Outbound Expert positioning)</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Daily Volume</div>
+        <div class="cell-value">20–25 connection requests per profile/day</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Offer</div>
+        <div class="cell-value">Full-service LinkedIn outbound system — strategy, setup, execution &amp; optimization</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Ticket Size</div>
+        <div class="cell-value">$10,000 – $20,000 (retainer + performance)</div>
+      </div>
+    </div>
+
+    <h3>Daily Capacity (Per Profile)</h3>
+    <table>
+      <thead>
+        <tr><th>Action</th><th>Volume</th><th>Time</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Connection requests</strong></td><td>20–25/day</td><td>20 min</td><td>Stay under 25 to avoid LinkedIn limits</td></tr>
+        <tr><td><strong>First DMs (yesterday's accepts)</strong></td><td>8–12/day</td><td>15 min</td><td>Send within 24h of accept</td></tr>
+        <tr><td><strong>Follow-up DMs</strong></td><td>5–8/day</td><td>10 min</td><td>3–5 days after no reply</td></tr>
+        <tr><td><strong>Engage on targets' posts</strong></td><td>10–15/day</td><td>20 min</td><td>Comment with value, not "great post"</td></tr>
+        <tr><td><strong>Profile visits (warm-up)</strong></td><td>10–15/day</td><td>5 min</td><td>Visit before connecting — they see the notification</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      With 2 profiles: 40–50 connection requests/day total → 16–24 accepts → 10–15 DMs → 4–6 calls/week → <strong>2–3 clients/month at 30–40% close rate.</strong>
+    </div>
+
+    <h3>Profile Split Strategy (If Using 2 Profiles)</h3>
+    <div class="profile-split">
+      <div class="profile-card">
+        <h4>Profile A — ICP #1</h4>
+        <p><strong>Headline:</strong> "Helping growth-stage agencies build predictable pipeline through LinkedIn outbound — from strategy to execution"</p>
+        <p><strong>Targets:</strong> Agency founders, CEOs, and VPs at mid-size to large marketing agencies</p>
+        <p><strong>Tone:</strong> Strategic, results-driven, executive-level</p>
+      </div>
+      <div class="profile-card">
+        <h4>Profile B — ICP #2</h4>
+        <p><strong>Headline:</strong> "I help established lead gen firms add LinkedIn as a premium revenue channel — full-service, done-for-you"</p>
+        <p><strong>Targets:</strong> Lead gen agency owners, outbound agency founders scaling to enterprise clients</p>
+        <p><strong>Tone:</strong> Authority, premium positioning, channel diversification</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ICP #1 -->
+  <div class="section page-break">
+    <div class="section-label">ICP #1</div>
+    <h2>Growth-Stage Agencies Scaling Past $50K/mo</h2>
+    <p class="section-desc">Agency founders and CEOs running established marketing operations who need a predictable outbound engine to reach their next revenue tier</p>
+    <hr class="divider">
+
+    <h3>Who They Are</h3>
+    <div class="info-grid">
+      <div class="cell">
+        <div class="cell-label">Person</div>
+        <div class="cell-value">Founder / CEO / VP Growth at a performance marketing or full-service agency</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Stage</div>
+        <div class="cell-value">Scaling past $50K/mo, raising capital, or expanding into new verticals</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Team Size</div>
+        <div class="cell-value">15–100 people (past the scrappy startup phase)</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Revenue</div>
+        <div class="cell-value">$50K–$500K/mo — established but need to accelerate</div>
+      </div>
+    </div>
+
+    <h3>Why They Buy</h3>
+    <div class="callout">
+      They've built something real but hit a growth ceiling. Referrals got them here but won't get them to the next tier. They're hiring, expanding services, maybe raising — and they need a <strong>predictable pipeline engine</strong> that books qualified calls on autopilot. At their revenue level, $10K–$20K/mo for a system that delivers 15–25 qualified meetings monthly is a no-brainer. Your system = their growth shortcut.
+    </div>
+
+    <h3>Their 4 Pain Points (In Priority Order)</h3>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-label">Pain #1</div>
+        <div class="pain-text">Referral dependency — unpredictable revenue, can't forecast growth</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">Pain #2</div>
+        <div class="pain-text">Can't scale past current revenue — no outbound motion to open new doors</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">Pain #3</div>
+        <div class="pain-text">Hiring SDRs is expensive and slow — need pipeline now, not in 6 months</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">Pain #4</div>
+        <div class="pain-text">Want to land bigger clients — need to be in front of decision-makers at mid-market companies</div>
+      </div>
+    </div>
+
+    <h3>Qualification — Must Hit 3 of 5</h3>
+    <ul class="check-list qualify">
+      <li><strong>Runs a marketing / performance / Meta ads agency</strong> — headline, company, or website confirms it</li>
+      <li><strong>Revenue or growth signals</strong> — talks about hiring, new clients, revenue milestones, expanding team, or fundraising</li>
+      <li><strong>No outbound team in place</strong> — no SDR team, no dedicated outbound channel. They rely on referrals, inbound, and word of mouth</li>
+      <li><strong>Active on LinkedIn</strong> — posting about agency life, wins, lessons — engaged audience of 1,000+</li>
+      <li><strong>Decision-maker</strong> — Founder, CEO, VP Growth, or Head of Business Development with budget authority</li>
+    </ul>
+
+    <h3>Disqualify — Skip If Any Apply</h3>
+    <ul class="check-list disqualify">
+      <li>Already has a sales team or outbound motion generating consistent deal flow</li>
+      <li>Enterprise agency (500+ people) — too complex, procurement cycles too long</li>
+      <li>Solo freelancer with no agency structure (no budget for $10K–$20K/mo)</li>
+      <li>Agency focused exclusively on SEO, web dev, or non-paid channels</li>
+      <li>No growth signals — lifestyle business, not trying to scale</li>
+    </ul>
+  </div>
+
+  <!-- ICP #1 PROSPECTING -->
+  <div class="section page-break">
+    <div class="section-label">ICP #1</div>
+    <h2>How to Find Them — Prospect Mining</h2>
+    <p class="section-desc">Exact methods to build your prospect list for growth-stage agency founders</p>
+    <hr class="divider">
+
+    <h3>Method 1 — LinkedIn Sales Navigator Searches</h3>
+
+    <div class="search-box">
+      <h4>Search A: Direct Title Match</h4>
+      <ul>
+        <li><strong>Title:</strong> "Founder" OR "CEO" OR "Co-Founder" OR "Managing Director" OR "VP Growth"</li>
+        <li><strong>Company headcount:</strong> 11–200</li>
+        <li><strong>Industry:</strong> Marketing & Advertising, Internet</li>
+        <li><strong>Keywords (company):</strong> "Meta ads" OR "Facebook ads" OR "paid social" OR "performance marketing" OR "digital agency"</li>
+        <li><strong>Posted on LinkedIn:</strong> Past 30 days</li>
+        <li><strong>Geography:</strong> US, UK, Canada, Australia (English-speaking, high-budget markets)</li>
+      </ul>
+    </div>
+
+    <div class="search-box">
+      <h4>Search B: Funding & Growth Signal Match</h4>
+      <ul>
+        <li><strong>Title:</strong> "Founder" OR "CEO"</li>
+        <li><strong>Keywords (profile):</strong> "raised" OR "funding" OR "investors" OR "scaling" OR "hiring" OR "Inc 5000"</li>
+        <li><strong>Industry:</strong> Marketing & Advertising</li>
+        <li><strong>Company headcount:</strong> 11–200</li>
+      </ul>
+    </div>
+
+    <h3>Method 2 — Crunchbase / Funding Database Mining</h3>
+    <div class="search-box">
+      <h4>How to do it:</h4>
+      <ul>
+        <li>Search Crunchbase for companies in "Advertising" or "Marketing" that raised Seed, Series A, or Series B in last 18 months</li>
+        <li>Filter for companies with "Facebook ads," "Meta," "paid social," or "performance marketing" in description</li>
+        <li>Target companies with 15–100 employees and $1M+ in funding</li>
+        <li>Pull the founder/CEO names → find them on LinkedIn → qualify → connect</li>
+        <li><strong>Why this works:</strong> These are CONFIRMED funded agencies with budget authority. Highest intent upper-market prospects.</li>
+      </ul>
+    </div>
+
+    <h3>Method 3 — Community & Content Mining</h3>
+    <table>
+      <thead>
+        <tr><th>Source</th><th>What to Look For</th><th>How to Use It</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>LinkedIn posts</td>
+          <td>Search "agency growth" or "scaling my agency" in posts. Find founders posting about milestones.</td>
+          <td>Comment meaningfully on 3–5 posts → connect → DM. Warm > cold.</td>
+        </tr>
+        <tr>
+          <td>Agency podcasts</td>
+          <td>Agency founders on marketing podcasts discussing growth, hiring, funding.</td>
+          <td>Perfect warm opener: "Heard you on [podcast] — loved the bit about [X]"</td>
+        </tr>
+        <tr>
+          <td>Job boards</td>
+          <td>Agencies hiring SDRs, account managers, media buyers = growing = potential buyer</td>
+          <td>If they're hiring sales but don't have outbound systems, that's your gap.</td>
+        </tr>
+        <tr>
+          <td>Agency directories</td>
+          <td>Clutch.co, G2, DesignRush — filter by "Facebook Advertising" or "PPC" with 15+ employees</td>
+          <td>Pull agency names → find founders on LinkedIn → qualify → connect</td>
+        </tr>
+        <tr>
+          <td>Inc 5000 / award lists</td>
+          <td>Fast-growing agencies on Inc 5000, Ad Age lists, marketing award winners</td>
+          <td>Warm opener: "Congrats on the [award] — impressive growth trajectory"</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Method 4 — AI-Assisted Lead Scraping</h3>
+    <div class="search-box">
+      <h4>Build a scraping workflow:</h4>
+      <ul>
+        <li><strong>Step 1:</strong> Use Apollo.io, LeadOcean, or PhantomBuster to scrape LinkedIn profiles matching your Sales Nav filters</li>
+        <li><strong>Step 2:</strong> Export to spreadsheet — filter for growth signals in bio/headline (keywords: raised, funded, scaling, hiring, expanding)</li>
+        <li><strong>Step 3:</strong> Score each lead: 1 point per qualification checkbox hit. Only message 3+ scores.</li>
+        <li><strong>Step 4:</strong> Enrich with company data — check team size (15–100), revenue signals, and whether they already have outbound</li>
+        <li><strong>Step 5:</strong> Load qualified list into your LinkedIn outbound sequence</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ICP #1 DM SEQUENCE -->
+  <div class="section page-break">
+    <div class="section-label">ICP #1</div>
+    <h2>DM Sequence — Growth-Stage Agencies</h2>
+    <p class="section-desc">Scripts tailored for agency founders who are scaling and need predictable pipeline</p>
+    <hr class="divider">
+
+    <div class="callout">
+      Angle: "You've built something real — referrals got you here, but they won't get you to the next level. I'll build you a predictable outbound engine that books 15–25 qualified calls monthly."
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 1 — Connection Request</div>
+      <div class="step-timing">Use a note — these people get lots of random requests</div>
+      <p class="script">"Hey [name] — saw you're building [agency name] in the [niche] space. Impressive trajectory. Would love to connect and exchange ideas on growth."</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 2 — Opening DM</div>
+      <div class="step-timing">24 hours after accept</div>
+      <p class="script">"Thanks for connecting, [name]. Quick question — how are you generating new business right now? Most agency founders I work with at your stage are relying heavily on referrals and inbound, but those don't scale predictably. Curious if that's the same for you."</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 3 — The Pivot</div>
+      <div class="step-timing">After they reply (they'll likely say referrals/inbound)</div>
+      <p class="script">"That's exactly what I hear from most agency founders doing $50K+ per month. Referrals are great but they're unpredictable — you can't build a growth plan around them.<br><br>What I do is build full-service LinkedIn outbound systems for agencies like yours — targeted prospecting, messaging, automation, and optimization. We handle everything. The agencies I work with typically see 15–25 qualified calls per month within 60 days.<br><br>Would it be worth a quick 20-min call to see if this fits what you're building? No pitch — just want to understand your goals and see if there's a fit."</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 4 — Follow-Up</div>
+      <div class="step-timing">3–5 days if no reply</div>
+      <p class="script">"Hey [name] — no pressure at all. Just figured with the growth you're in, having a predictable pipeline of qualified opportunities might take some weight off. Happy to chat whenever timing's right."</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 5 — Break-Up Message</div>
+      <div class="step-timing">7 days after follow-up, final touch</div>
+      <p class="script">"Last one from me — I know you're busy scaling. If building a predictable outbound channel ever becomes a priority, I'm here. Either way, rooting for [agency name]."</p>
+    </div>
+
+    <h3>Expected Numbers — ICP #1 (Per Profile)</h3>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="num">20-25</div>
+        <div class="label">Connects / Day</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">8-12</div>
+        <div class="label">Accepts / Day</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">4-6</div>
+        <div class="label">Calls / Week</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">2-3</div>
+        <div class="label">Clients / Month</div>
+      </div>
+    </div>
+
+    <div class="callout">
+      22 connects/day → 8–12 accepts (40%) → 4–5 convos/day → 4–6 calls/week → at 30–40% close on $10,000–$20,000 → <strong>2–3 new clients/month per profile</strong>
+    </div>
+  </div>
+
+  <!-- ICP #2 -->
+  <div class="section page-break">
+    <div class="section-label">ICP #2</div>
+    <h2>Established Lead Gen Firms Going Enterprise</h2>
+    <p class="section-desc">Lead gen agency owners and outbound firms doing $10K–$50K/mo who want to add LinkedIn as a premium channel and land bigger clients</p>
+    <hr class="divider">
+
+    <h3>Who They Are</h3>
+    <div class="info-grid">
+      <div class="cell">
+        <div class="cell-label">Person</div>
+        <div class="cell-value">Lead gen agency owners &amp; established outbound firms (5–30 people)</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Revenue</div>
+        <div class="cell-value">$10K–$50K/mo (profitable but hitting a channel ceiling)</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">Core Problem</div>
+        <div class="cell-value">Email deliverability dying + stuck selling to SMBs when enterprise is the prize</div>
+      </div>
+      <div class="cell">
+        <div class="cell-label">What They Want</div>
+        <div class="cell-value">Enterprise clients — funded startups, mid-market, not local SMBs</div>
+      </div>
+    </div>
+
+    <h3>Why They Buy</h3>
+    <div class="callout">
+      Cold email is getting crushed — Google/Microsoft crackdowns, spam filters, inbox limits. They're one update away from losing their entire pipeline. They KNOW they need LinkedIn as a second (or primary) channel but <strong>don't have the infrastructure, tech stack, or know-how</strong> to build LinkedIn outbound at scale themselves. At $10K–$20K/mo, your full-service system pays for itself with one enterprise deal. You remove the blocker and position them for the upper market.
+    </div>
+
+    <h3>Their 4 Pain Points (In Priority Order)</h3>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-label">Pain #1</div>
+        <div class="pain-text">Deliverability dying — spam filters, inbox limits, domain burns threatening their business</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">Pain #2</div>
+        <div class="pain-text">Can't land enterprise clients — stuck in the SMB world with low-ticket deals</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">Pain #3</div>
+        <div class="pain-text">Channel dependency — 100% reliant on cold email, one algorithm change away from zero pipeline</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">Pain #4</div>
+        <div class="pain-text">No LinkedIn infrastructure — want multi-channel but don't have the systems, scripts, or automation</div>
+      </div>
+    </div>
+
+    <h3>Qualification — Must Hit 3 of 5</h3>
+    <ul class="check-list qualify">
+      <li><strong>Mentions cold email or outbound</strong> in headline, about section, or recent posts</li>
+      <li><strong>Established operation</strong> — 5–30 person team, real agency branding, track record of clients</li>
+      <li><strong>Active on LinkedIn</strong> — posted or commented in last 30 days with engaged following</li>
+      <li><strong>Growth language</strong> — "scaling," "enterprise," "next level," "growing my agency," "land bigger clients"</li>
+      <li><strong>No LinkedIn outbound in place</strong> — email-only or mostly email operation. This is the gap you fill.</li>
+    </ul>
+
+    <h3>Disqualify — Skip If Any Apply</h3>
+    <ul class="check-list disqualify">
+      <li>Already running LinkedIn outbound at scale for their own clients</li>
+      <li>Solo freelancer with no team or agency infrastructure (can't afford $10K–$20K/mo)</li>
+      <li>Dead profile — no posts or activity in 60+ days</li>
+      <li>Job seeker, not a service provider</li>
+      <li>Selling a cold email SaaS tool — they're a vendor, not your buyer</li>
+    </ul>
+  </div>
+
+  <!-- ICP #2 PROSPECTING -->
+  <div class="section page-break">
+    <div class="section-label">ICP #2</div>
+    <h2>How to Find Them — Prospect Mining</h2>
+    <p class="section-desc">Exact methods to build your prospect list for established lead gen firms</p>
+    <hr class="divider">
+
+    <h3>Method 1 — LinkedIn Sales Navigator Searches</h3>
+
+    <div class="search-box">
+      <h4>Search A: Cold Email Agency Operators (Highest Intent)</h4>
+      <ul>
+        <li><strong>Title:</strong> "Founder" OR "CEO" OR "Owner" OR "Managing Partner"</li>
+        <li><strong>Company headcount:</strong> 2–50</li>
+        <li><strong>Industry:</strong> Marketing & Advertising, Business Consulting</li>
+        <li><strong>Keywords (profile):</strong> Instantly, Smartlead, Lemlist, cold outreach, outbound, cold email, lead generation</li>
+        <li><strong>Posted on LinkedIn:</strong> Past 30 days</li>
+      </ul>
+    </div>
+
+    <div class="search-box">
+      <h4>Search B: Lead Gen Agency Owners</h4>
+      <ul>
+        <li><strong>Title:</strong> "Lead Generation" OR "Outbound Specialist" OR "Email Marketing" OR "SDR Agency"</li>
+        <li><strong>Company headcount:</strong> 2–50</li>
+        <li><strong>Keywords:</strong> "building agency" OR "scaling" OR "enterprise clients" OR "outbound agency"</li>
+      </ul>
+    </div>
+
+    <div class="search-box">
+      <h4>Search C: Agency Builders Going Upmarket</h4>
+      <ul>
+        <li><strong>Title:</strong> "Founder" OR "Owner" OR "CEO"</li>
+        <li><strong>Keywords:</strong> "lead gen agency" OR "outreach agency" OR "email agency" OR "B2B lead generation"</li>
+        <li><strong>Company headcount:</strong> 5–50</li>
+        <li><strong>Revenue signals:</strong> Look for mentions of "enterprise," "mid-market," "upmarket" in their recent posts</li>
+      </ul>
+    </div>
+
+    <h3>Method 2 — Tool-Based Community Mining</h3>
+    <table>
+      <thead>
+        <tr><th>Source</th><th>What to Look For</th><th>How to Use It</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Instantly.ai community</td>
+          <td>Users posting questions, sharing results, asking for help with deliverability</td>
+          <td>Find their LinkedIn profiles → qualify → connect. They're confirmed cold emailers.</td>
+        </tr>
+        <tr>
+          <td>Smartlead / Lemlist users</td>
+          <td>People on LinkedIn mentioning these tools in posts or comments</td>
+          <td>Search LinkedIn posts for "Instantly" or "Smartlead" → find the people commenting</td>
+        </tr>
+        <tr>
+          <td>Skool communities</td>
+          <td>Cold email Skool groups, lead gen masterminds, outbound communities</td>
+          <td>Members who post about struggling with deliverability or scaling = your buyers</td>
+        </tr>
+        <tr>
+          <td>YouTube comments</td>
+          <td>Comments on cold email tutorials (Alex Berman, Iman Gadzhi, lead gen YouTubers)</td>
+          <td>People asking questions = established operators who need help. Find them on LinkedIn.</td>
+        </tr>
+        <tr>
+          <td>Twitter/X cold email circles</td>
+          <td>People tweeting about cold email setups, domain warming, inbox rotation</td>
+          <td>Cross-reference to LinkedIn → qualify → connect</td>
+        </tr>
+        <tr>
+          <td>Facebook groups</td>
+          <td>"Cold Email Outreach," "B2B Lead Gen," "Agency Growth" groups</td>
+          <td>Active posters who are NOT selling tools = potential buyers</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Method 3 — AI-Assisted Lead Scraping</h3>
+    <div class="search-box">
+      <h4>Build a scraping workflow:</h4>
+      <ul>
+        <li><strong>Step 1:</strong> Use Apollo.io or PhantomBuster to scrape LinkedIn profiles matching Sales Nav filters above</li>
+        <li><strong>Step 2:</strong> Export to spreadsheet — filter for cold email keywords in bio/headline</li>
+        <li><strong>Step 3:</strong> Score each lead: 1 point per qualification checkbox. Only message 3+ scores.</li>
+        <li><strong>Step 4:</strong> Check their website/landing page — if they offer lead gen or cold email services and have a real team, they're a perfect fit</li>
+        <li><strong>Step 5:</strong> Load qualified list into your LinkedIn outbound sequence</li>
+      </ul>
+    </div>
+
+    <div class="callout" style="background: var(--accent-light);">
+      <strong>Pro tip:</strong> Search LinkedIn for posts containing "deliverability issues" or "cold email is dead" or "emails going to spam." The people posting AND the people commenting on those posts are your warmest leads — they're already feeling the pain.
+    </div>
+  </div>
+
+  <!-- ICP #2 DM SEQUENCE -->
+  <div class="section page-break">
+    <div class="section-label">ICP #2</div>
+    <h2>DM Sequence — Lead Gen Firms</h2>
+    <p class="section-desc">Scripts for established lead gen operators who need a premium second channel</p>
+    <hr class="divider">
+
+    <div class="callout">
+      Angle: "Cold email alone is one Google update away from dying. Add LinkedIn outbound as a premium channel — I'll build the entire system, you focus on closing enterprise deals."
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 1 — Connection Request</div>
+      <div class="step-timing">No note (higher accept rate) or short note:</div>
+      <p class="script">"Hey [name] — saw you're in the lead gen / outbound space. Always good to connect with people doing this work at scale."</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 2 — Opening DM</div>
+      <div class="step-timing">24 hours after accept</div>
+      <p class="script">"Hey [name], quick question — are you finding cold email is getting tougher this year? Deliverability, inbox limits, all that. I'm seeing a lot of established outbound agencies hitting the same wall. Curious what you're seeing on your end."</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 3 — The Pivot</div>
+      <div class="step-timing">After they reply</div>
+      <p class="script">"Yeah that tracks. Honestly what's been working for the established lead gen firms I work with is adding LinkedIn outbound as a premium channel. Not replacing email — just not being 100% dependent on it.<br><br>I build the entire LinkedIn outbound system — targeting, scripts, automation, optimization — so you can focus on closing. The firms I work with use it to land enterprise clients they'd never reach through email alone.<br><br>Would it be worth a 20-min call to see if it'd make sense for your operation?"</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 4 — Follow-Up</div>
+      <div class="step-timing">3–5 days if no reply</div>
+      <p class="script">"No worries if timing's off — just figured since you're already doing outbound at scale, adding LinkedIn as a premium channel that books enterprise meetings might be worth a look. Happy to stay connected either way."</p>
+    </div>
+
+    <div class="dm-box">
+      <div class="step-label">Step 5 — Break-Up Message</div>
+      <div class="step-timing">7 days after follow-up, final touch</div>
+      <p class="script">"Last one from me — if adding LinkedIn as a revenue channel ever becomes a priority, I'm around. Keep crushing it with the outbound."</p>
+    </div>
+
+    <h3>Expected Numbers — ICP #2 (Per Profile)</h3>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="num">20-25</div>
+        <div class="label">Connects / Day</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">8-12</div>
+        <div class="label">Accepts / Day</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">3-5</div>
+        <div class="label">Calls / Week</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">2-3</div>
+        <div class="label">Clients / Month</div>
+      </div>
+    </div>
+
+    <div class="callout">
+      22 connects/day → 8–12 accepts (40%) → 3–5 convos/day → 3–5 calls/week → at 25–35% close on $10,000–$20,000 → <strong>2–3 new clients/month per profile</strong>
+    </div>
+  </div>
+
+  <!-- COMBINED -->
+  <div class="section page-break">
+    <div class="section-label">Combined</div>
+    <h2>ICP #1 vs #2 — Side by Side</h2>
+    <p class="section-desc">Quick reference for targeting decisions</p>
+    <hr class="divider">
+
+    <div style="overflow-x:auto">
+    <table>
+      <thead>
+        <tr><th>Dimension</th><th>ICP #1 — Growth-Stage Agencies</th><th>ICP #2 — Lead Gen Firms</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Who</td><td>Agency founders/CEOs, 15–100 people</td><td>Lead gen agency owners, 5–30 people</td></tr>
+        <tr><td>Revenue</td><td>$50K–$500K/mo</td><td>$10K–$50K/mo</td></tr>
+        <tr><td>Buyer trigger</td><td>Hit referral ceiling / need predictable pipeline to scale</td><td>Deliverability dying / need a premium channel for enterprise clients</td></tr>
+        <tr><td>Your angle</td><td>"Predictable pipeline engine to hit your next revenue tier"</td><td>"Add LinkedIn as a premium channel to land enterprise clients"</td></tr>
+        <tr><td>Prospect volume</td><td>Smaller pool, higher value per deal</td><td>Larger pool, strong pain point urgency</td></tr>
+        <tr><td>Close rate</td><td>30–40% (higher urgency at scale)</td><td>25–35% (need education on ROI)</td></tr>
+        <tr><td>Best finding method</td><td>Crunchbase + LinkedIn growth signals + award lists</td><td>Tool communities + LinkedIn keyword search</td></tr>
+        <tr><td>Profile to use</td><td>Profile A (agency growth positioning)</td><td>Profile B (lead gen expert positioning)</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>Combined Monthly Projections (2 Profiles)</h3>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="num">40-50</div>
+        <div class="label">Total Connects / Day</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">16-24</div>
+        <div class="label">Accepts / Day</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">7-11</div>
+        <div class="label">Calls / Week</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">4-6</div>
+        <div class="label">Clients / Month</div>
+      </div>
+    </div>
+
+    <div class="revenue-callout">
+      At $10,000–$20,000 per client → <strong>$40,000–$120,000 in monthly retainer revenue</strong> + performance bonuses on top.
+    </div>
+
+    <h3>Weekly Schedule</h3>
+    <table>
+      <thead>
+        <tr><th>Day</th><th>Profile A (ICP #1)</th><th>Profile B (ICP #2)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Mon–Fri</strong></td><td>20–25 connects + DMs + engagement (1 hr)</td><td>20–25 connects + DMs + engagement (1 hr)</td></tr>
+        <tr><td><strong>Saturday</strong></td><td>Scrape + qualify new leads for next week</td><td>Scrape + qualify new leads for next week</td></tr>
+        <tr><td><strong>Sunday</strong></td><td colspan="2">Analyze reply rates, adjust messaging, prep sequences</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer">
+    ICP #1 + #2 Full Playbook — Upper Market Edition <span>|</span> Confidential <span>|</span> December 2026
+  </div>
+
+</div>
+</body>
+</html>
